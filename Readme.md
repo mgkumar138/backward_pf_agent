@@ -4,7 +4,7 @@ This repository contains the code to replicate the simulations presented in the 
 
 > **Predictive Coding of Reward in the Hippocampus**  
 > Mohammad Yaghoubi, M Ganesh Kumar, Andres Nieto-Posadas, Coralie-Anne Mosser, Thomas Gisiger, Émmanuel Wilson, Cengiz Pehlevan, Sylvain Williams, Mark P. Brandon.  
-> Nature 2025
+> Nature 2026
 
 ## Overview
 
